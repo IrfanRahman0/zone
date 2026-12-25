@@ -1,0 +1,553 @@
+date,home,away,home_goals,away_goals
+2025-08-09,Birmingham,Wrexham,1,2
+2025-08-09,West Brom,Blackburn,1,0
+2025-08-09,Bristol City,Watford,2,1
+2025-08-09,Swansea,Charlton,3,0
+2025-08-09,Coventry,Stoke,1,0
+2025-08-09,Southampton,Derby,4,3
+2025-08-09,Hull,Sheffield Weds,2,3
+2025-08-09,Sheffield United,Ipswich,2,1
+2025-08-09,Leicester,QPR,1,0
+2025-08-09,Preston,Middlesbrough,2,3
+2025-08-09,Millwall,Portsmouth,1,1
+2025-08-09,Oxford,Norwich,2,1
+2025-08-16,Blackburn,Birmingham,1,2
+2025-08-16,Bristol City,Wrexham,0,3
+2025-08-16,West Brom,Charlton,1,1
+2025-08-16,Coventry,Watford,2,1
+2025-08-16,Swansea,Derby,1,2
+2025-08-16,Hull,Stoke,1,3
+2025-08-16,Southampton,Ipswich,3,1
+2025-08-16,Leicester,Sheffield Weds,1,2
+2025-08-16,Sheffield United,Middlesbrough,2,1
+2025-08-16,Millwall,QPR,1,0
+2025-08-16,Preston,Norwich,0,0
+2025-08-16,Oxford,Portsmouth,2,2
+2025-08-23,Birmingham,Bristol City,1,1
+2025-08-23,Blackburn,Charlton,2,2
+2025-08-23,Coventry,Wrexham,1,0
+2025-08-23,West Brom,Derby,1,2
+2025-08-23,Hull,Watford,1,1
+2025-08-23,Swansea,Ipswich,2,1
+2025-08-23,Leicester,Stoke,0,0
+2025-08-23,Southampton,Middlesbrough,1,2
+2025-08-23,Millwall,Sheffield Weds,1,0
+2025-08-23,Sheffield United,Norwich,2,0
+2025-08-23,Oxford,QPR,0,3
+2025-08-23,Preston,Portsmouth,0,0
+2025-08-30,Charlton,Birmingham,0,1
+2025-08-30,Coventry,Bristol City,4,0
+2025-08-30,Blackburn,Derby,2,0
+2025-08-30,Hull,Wrexham,1,1
+2025-08-30,West Brom,Ipswich,0,3
+2025-08-30,Leicester,Watford,3,4
+2025-08-30,Swansea,Middlesbrough,3,3
+2025-08-30,Millwall,Stoke,3,2
+2025-08-30,Southampton,Norwich,1,2
+2025-08-30,Oxford,Sheffield Weds,0,2
+2025-08-30,Sheffield United,Portsmouth,1,0
+2025-08-30,Preston,QPR,1,0
+2025-09-06,Birmingham,Coventry,1,3
+2025-09-06,Charlton,Derby,3,1
+2025-09-06,Hull,Bristol City,0,0
+2025-09-06,Blackburn,Ipswich,1,1
+2025-09-06,Leicester,Wrexham,2,2
+2025-09-06,West Brom,Middlesbrough,1,2
+2025-09-06,Millwall,Watford,2,0
+2025-09-06,Swansea,Norwich,1,2
+2025-09-06,Oxford,Stoke,0,2
+2025-09-06,Southampton,Portsmouth,3,4
+2025-09-06,Preston,Sheffield Weds,2,1
+2025-09-06,Sheffield United,QPR,2,1
+2025-09-13,Derby,Birmingham,0,1
+2025-09-13,Hull,Coventry,0,0
+2025-09-13,Charlton,Ipswich,2,0
+2025-09-13,Leicester,Bristol City,1,0
+2025-09-13,Blackburn,Middlesbrough,4,1
+2025-09-13,Millwall,Wrexham,1,3
+2025-09-13,West Brom,Norwich,0,1
+2025-09-13,Oxford,Watford,1,1
+2025-09-13,Swansea,Portsmouth,2,0
+2025-09-13,Preston,Stoke,2,0
+2025-09-13,Southampton,QPR,0,0
+2025-09-13,Sheffield United,Sheffield Weds,0,1
+2025-09-20,Birmingham,Hull,1,1
+2025-09-20,Derby,Ipswich,1,1
+2025-09-20,Leicester,Coventry,0,0
+2025-09-20,Charlton,Middlesbrough,3,2
+2025-09-20,Millwall,Bristol City,3,0
+2025-09-20,Blackburn,Norwich,2,1
+2025-09-20,Oxford,Wrexham,1,4
+2025-09-20,West Brom,Portsmouth,0,0
+2025-09-20,Preston,Watford,1,3
+2025-09-20,Swansea,QPR,0,2
+2025-09-20,Sheffield United,Stoke,2,1
+2025-09-20,Southampton,Sheffield Weds,2,2
+2025-09-27,Ipswich,Birmingham,1,0
+2025-09-27,Leicester,Hull,0,0
+2025-09-27,Derby,Middlesbrough,1,1
+2025-09-27,Millwall,Coventry,2,0
+2025-09-27,Charlton,Norwich,1,1
+2025-09-27,Oxford,Bristol City,2,0
+2025-09-27,Blackburn,Portsmouth,3,0
+2025-09-27,Preston,Wrexham,2,2
+2025-09-27,West Brom,QPR,2,0
+2025-09-27,Sheffield United,Watford,5,2
+2025-09-27,Swansea,Sheffield Weds,1,0
+2025-09-27,Southampton,Stoke,5,3
+2025-10-04,Birmingham,Leicester,1,1
+2025-10-04,Ipswich,Middlesbrough,2,0
+2025-10-04,Millwall,Hull,1,2
+2025-10-04,Derby,Norwich,1,1
+2025-10-04,Oxford,Coventry,0,0
+2025-10-04,Charlton,Portsmouth,1,3
+2025-10-04,Preston,Bristol City,4,1
+2025-10-04,Blackburn,QPR,0,2
+2025-10-04,Sheffield United,Wrexham,1,0
+2025-10-04,West Brom,Sheffield Weds,1,1
+2025-10-04,Southampton,Watford,4,1
+2025-10-04,Swansea,Stoke,1,0
+2025-10-11,Middlesbrough,Birmingham,1,3
+2025-10-11,Millwall,Leicester,0,2
+2025-10-11,Ipswich,Norwich,0,1
+2025-10-11,Oxford,Hull,4,1
+2025-10-11,Derby,Portsmouth,2,1
+2025-10-11,Preston,Coventry,2,1
+2025-10-11,Charlton,QPR,2,0
+2025-10-11,Sheffield United,Bristol City,6,2
+2025-10-11,Blackburn,Sheffield Weds,0,2
+2025-10-11,Southampton,Wrexham,0,1
+2025-10-11,West Brom,Stoke,2,4
+2025-10-11,Swansea,Watford,1,0
+2025-10-18,Birmingham,Millwall,1,1
+2025-10-18,Middlesbrough,Norwich,2,1
+2025-10-18,Oxford,Leicester,0,3
+2025-10-18,Ipswich,Portsmouth,0,3
+2025-10-18,Preston,Hull,0,3
+2025-10-18,Derby,QPR,3,0
+2025-10-18,Sheffield United,Coventry,2,0
+2025-10-18,Charlton,Sheffield Weds,0,0
+2025-10-18,Southampton,Bristol City,3,0
+2025-10-18,Blackburn,Stoke,4,1
+2025-10-18,Swansea,Wrexham,0,3
+2025-10-18,West Brom,Watford,1,1
+2025-10-25,Norwich,Birmingham,1,3
+2025-10-25,Oxford,Millwall,1,1
+2025-10-25,Middlesbrough,Portsmouth,2,1
+2025-10-25,Preston,Leicester,2,1
+2025-10-25,Ipswich,QPR,5,0
+2025-10-25,Sheffield United,Hull,0,1
+2025-10-25,Derby,Sheffield Weds,6,1
+2025-10-25,Southampton,Coventry,1,2
+2025-10-25,Charlton,Stoke,1,3
+2025-10-25,Swansea,Bristol City,2,2
+2025-10-25,Blackburn,Watford,2,1
+2025-10-25,West Brom,Wrexham,1,1
+2025-11-01,Birmingham,Oxford,1,0
+2025-11-01,Norwich,Portsmouth,0,1
+2025-11-01,Preston,Millwall,0,0
+2025-11-01,Middlesbrough,QPR,2,3
+2025-11-01,Sheffield United,Leicester,4,0
+2025-11-01,Ipswich,Sheffield Weds,2,0
+2025-11-01,Southampton,Hull,5,4
+2025-11-01,Derby,Stoke,2,2
+2025-11-01,Swansea,Coventry,2,2
+2025-11-01,Charlton,Watford,2,1
+2025-11-01,West Brom,Bristol City,0,1
+2025-11-01,Blackburn,Wrexham,2,0
+2025-11-08,Portsmouth,Birmingham,0,1
+2025-11-08,Preston,Oxford,3,0
+2025-11-08,Norwich,QPR,1,0
+2025-11-08,Sheffield United,Millwall,5,3
+2025-11-08,Middlesbrough,Sheffield Weds,0,2
+2025-11-08,Southampton,Leicester,3,3
+2025-11-08,Ipswich,Stoke,1,0
+2025-11-08,Swansea,Hull,1,1
+2025-11-08,Derby,Watford,0,2
+2025-11-08,West Brom,Coventry,1,2
+2025-11-08,Charlton,Wrexham,4,1
+2025-11-08,Blackburn,Bristol City,2,0
+2025-11-15,Birmingham,Preston,1,1
+2025-11-15,Portsmouth,QPR,1,1
+2025-11-15,Sheffield United,Oxford,3,0
+2025-11-15,Norwich,Sheffield Weds,2,0
+2025-11-15,Southampton,Millwall,1,0
+2025-11-15,Middlesbrough,Stoke,1,0
+2025-11-15,Swansea,Leicester,2,1
+2025-11-15,Ipswich,Watford,2,0
+2025-11-15,West Brom,Hull,1,4
+2025-11-15,Derby,Wrexham,1,1
+2025-11-15,Blackburn,Coventry,0,2
+2025-11-15,Charlton,Bristol City,3,1
+2025-11-22,QPR,Birmingham,1,0
+2025-11-22,Sheffield United,Preston,1,2
+2025-11-22,Portsmouth,Sheffield Weds,2,3
+2025-11-22,Southampton,Oxford,4,2
+2025-11-22,Norwich,Stoke,1,3
+2025-11-22,Swansea,Millwall,4,2
+2025-11-22,Middlesbrough,Watford,2,1
+2025-11-22,West Brom,Leicester,1,1
+2025-11-22,Ipswich,Wrexham,4,3
+2025-11-22,Blackburn,Hull,1,0
+2025-11-22,Derby,Bristol City,3,1
+2025-11-22,Charlton,Coventry,2,1
+2025-11-29,Birmingham,Sheffield United,2,0
+2025-11-29,QPR,Sheffield Weds,0,0
+2025-11-29,Southampton,Preston,2,1
+2025-11-29,Portsmouth,Stoke,2,2
+2025-11-29,Swansea,Oxford,7,1
+2025-11-29,Norwich,Watford,4,0
+2025-11-29,West Brom,Millwall,1,1
+2025-11-29,Middlesbrough,Wrexham,1,1
+2025-11-29,Blackburn,Leicester,1,0
+2025-11-29,Ipswich,Bristol City,2,1
+2025-11-29,Charlton,Hull,2,1
+2025-11-29,Derby,Coventry,4,2
+2025-12-06,Sheffield Weds,Birmingham,4,1
+2025-12-06,Southampton,Sheffield United,1,0
+2025-12-06,QPR,Stoke,4,3
+2025-12-06,Swansea,Preston,0,1
+2025-12-06,Portsmouth,Watford,1,1
+2025-12-06,West Brom,Oxford,1,1
+2025-12-06,Norwich,Wrexham,1,0
+2025-12-06,Blackburn,Millwall,0,1
+2025-12-06,Middlesbrough,Bristol City,4,1
+2025-12-06,Charlton,Leicester,2,3
+2025-12-06,Ipswich,Coventry,0,0
+2025-12-06,Derby,Hull,1,0
+2025-12-13,Birmingham,Southampton,2,2
+2025-12-13,Sheffield Weds,Stoke,1,3
+2025-12-13,Swansea,Sheffield United,1,2
+2025-12-13,QPR,Watford,0,1
+2025-12-13,West Brom,Preston,1,1
+2025-12-13,Portsmouth,Wrexham,2,0
+2025-12-13,Blackburn,Oxford,0,0
+2025-12-13,Norwich,Bristol City,2,1
+2025-12-13,Charlton,Millwall,5,0
+2025-12-13,Middlesbrough,Coventry,2,0
+2025-12-13,Derby,Leicester,1,1
+2025-12-13,Ipswich,Hull,2,1
+2025-12-20,Stoke,Birmingham,3,2
+2025-12-20,Swansea,Southampton,0,2
+2025-12-20,Sheffield Weds,Watford,1,0
+2025-12-20,West Brom,Sheffield United,2,2
+2025-12-20,QPR,Wrexham,2,1
+2025-12-20,Blackburn,Preston,2,0
+2025-12-20,Portsmouth,Bristol City,3,3
+2025-12-20,Charlton,Oxford,0,1
+2025-12-20,Norwich,Coventry,0,3
+2025-12-20,Derby,Millwall,2,1
+2025-12-20,Middlesbrough,Hull,2,0
+2025-12-20,Ipswich,Leicester,2,3
+2025-12-27,Birmingham,Swansea,0,2
+2025-12-27,Stoke,Watford,2,2
+2025-12-27,West Brom,Southampton,0,2
+2025-12-27,Sheffield Weds,Wrexham,4,1
+2025-12-27,Blackburn,Sheffield United,3,0
+2025-12-27,QPR,Bristol City,4,2
+2025-12-27,Charlton,Preston,3,0
+2025-12-27,Portsmouth,Coventry,3,2
+2025-12-27,Derby,Oxford,2,0
+2025-12-27,Norwich,Hull,2,4
+2025-12-27,Ipswich,Millwall,0,3
+2025-12-27,Middlesbrough,Leicester,2,2
+2026-01-03,Watford,Birmingham,2,2
+2026-01-03,West Brom,Swansea,1,0
+2026-01-03,Stoke,Wrexham,3,1
+2026-01-03,Blackburn,Southampton,2,1
+2026-01-03,Sheffield Weds,Bristol City,2,0
+2026-01-03,Charlton,Sheffield United,3,1
+2026-01-03,QPR,Coventry,2,1
+2026-01-03,Derby,Preston,2,1
+2026-01-03,Portsmouth,Hull,1,1
+2026-01-03,Ipswich,Oxford,5,1
+2026-01-03,Norwich,Leicester,0,1
+2026-01-03,Middlesbrough,Millwall,1,1
+2026-01-10,Birmingham,West Brom,2,2
+2026-01-10,Watford,Wrexham,2,1
+2026-01-10,Blackburn,Swansea,1,2
+2026-01-10,Stoke,Bristol City,2,0
+2026-01-10,Charlton,Southampton,0,2
+2026-01-10,Sheffield Weds,Coventry,0,1
+2026-01-10,Derby,Sheffield United,0,1
+2026-01-10,QPR,Hull,0,0
+2026-01-10,Ipswich,Preston,1,0
+2026-01-10,Portsmouth,Leicester,1,2
+2026-01-10,Middlesbrough,Oxford,2,2
+2026-01-10,Norwich,Millwall,2,0
+2026-01-17,Wrexham,Birmingham,4,0
+2026-01-17,Blackburn,West Brom,3,0
+2026-01-17,Watford,Bristol City,1,1
+2026-01-17,Charlton,Swansea,1,2
+2026-01-17,Stoke,Coventry,2,1
+2026-01-17,Derby,Southampton,0,1
+2026-01-17,Sheffield Weds,Hull,0,0
+2026-01-17,Ipswich,Sheffield United,0,2
+2026-01-17,QPR,Leicester,1,2
+2026-01-17,Middlesbrough,Preston,0,0
+2026-01-17,Portsmouth,Millwall,0,1
+2026-01-17,Norwich,Oxford,1,2
+2026-01-24,Birmingham,Blackburn,4,1
+2026-01-24,Wrexham,Bristol City,1,0
+2026-01-24,Charlton,West Brom,2,2
+2026-01-24,Watford,Coventry,3,1
+2026-01-24,Derby,Swansea,0,1
+2026-01-24,Stoke,Hull,0,2
+2026-01-24,Ipswich,Southampton,1,0
+2026-01-24,Sheffield Weds,Leicester,0,0
+2026-01-24,Middlesbrough,Sheffield United,0,5
+2026-01-24,QPR,Millwall,0,0
+2026-01-24,Norwich,Preston,3,0
+2026-01-24,Portsmouth,Oxford,2,0
+2026-01-31,Bristol City,Birmingham,2,2
+2026-01-31,Charlton,Blackburn,3,4
+2026-01-31,Wrexham,Coventry,0,1
+2026-01-31,Derby,West Brom,3,2
+2026-01-31,Watford,Hull,0,1
+2026-01-31,Ipswich,Swansea,2,1
+2026-01-31,Stoke,Leicester,0,0
+2026-01-31,Middlesbrough,Southampton,1,3
+2026-01-31,Sheffield Weds,Millwall,2,0
+2026-01-31,Norwich,Sheffield United,1,1
+2026-01-31,QPR,Oxford,5,2
+2026-01-31,Portsmouth,Preston,0,1
+2026-02-07,Birmingham,Charlton,1,0
+2026-02-07,Bristol City,Coventry,0,2
+2026-02-07,Derby,Blackburn,3,3
+2026-02-07,Wrexham,Hull,3,0
+2026-02-07,Ipswich,West Brom,2,0
+2026-02-07,Watford,Leicester,1,1
+2026-02-07,Middlesbrough,Swansea,2,1
+2026-02-07,Stoke,Millwall,3,2
+2026-02-07,Norwich,Southampton,3,1
+2026-02-07,Sheffield Weds,Oxford,2,0
+2026-02-07,Portsmouth,Sheffield United,3,1
+2026-02-07,QPR,Preston,3,1
+2026-02-14,Coventry,Birmingham,2,3
+2026-02-14,Derby,Charlton,3,1
+2026-02-14,Bristol City,Hull,1,3
+2026-02-14,Ipswich,Blackburn,3,0
+2026-02-14,Wrexham,Leicester,1,1
+2026-02-14,Middlesbrough,West Brom,3,0
+2026-02-14,Watford,Millwall,2,1
+2026-02-14,Norwich,Swansea,2,0
+2026-02-14,Stoke,Oxford,1,4
+2026-02-14,Portsmouth,Southampton,3,1
+2026-02-14,Sheffield Weds,Preston,0,0
+2026-02-14,QPR,Sheffield United,4,2
+2026-02-21,Birmingham,Derby,2,2
+2026-02-21,Coventry,Hull,0,0
+2026-02-21,Ipswich,Charlton,1,1
+2026-02-21,Bristol City,Leicester,0,0
+2026-02-21,Middlesbrough,Blackburn,2,2
+2026-02-21,Wrexham,Millwall,1,0
+2026-02-21,Norwich,West Brom,3,0
+2026-02-21,Watford,Oxford,3,2
+2026-02-21,Portsmouth,Swansea,2,0
+2026-02-21,Stoke,Preston,1,1
+2026-02-21,QPR,Southampton,0,2
+2026-02-21,Sheffield Weds,Sheffield United,3,2
+2026-02-28,Hull,Birmingham,2,2
+2026-02-28,Ipswich,Derby,2,1
+2026-02-28,Coventry,Leicester,1,2
+2026-02-28,Middlesbrough,Charlton,2,3
+2026-02-28,Bristol City,Millwall,0,2
+2026-02-28,Norwich,Blackburn,1,1
+2026-02-28,Wrexham,Oxford,4,1
+2026-02-28,Portsmouth,West Brom,2,1
+2026-02-28,Watford,Preston,0,0
+2026-02-28,QPR,Swansea,2,1
+2026-02-28,Stoke,Sheffield United,2,2
+2026-02-28,Sheffield Weds,Southampton,3,1
+2026-03-07,Birmingham,Ipswich,1,2
+2026-03-07,Hull,Leicester,1,2
+2026-03-07,Middlesbrough,Derby,0,2
+2026-03-07,Coventry,Millwall,0,3
+2026-03-07,Norwich,Charlton,1,0
+2026-03-07,Bristol City,Oxford,2,2
+2026-03-07,Portsmouth,Blackburn,0,0
+2026-03-07,Wrexham,Preston,3,0
+2026-03-07,QPR,West Brom,1,0
+2026-03-07,Watford,Sheffield United,0,2
+2026-03-07,Sheffield Weds,Swansea,1,0
+2026-03-07,Stoke,Southampton,0,1
+2026-03-14,Leicester,Birmingham,3,1
+2026-03-14,Middlesbrough,Ipswich,4,2
+2026-03-14,Hull,Millwall,1,2
+2026-03-14,Norwich,Derby,1,1
+2026-03-14,Coventry,Oxford,3,0
+2026-03-14,Portsmouth,Charlton,0,1
+2026-03-14,Bristol City,Preston,0,0
+2026-03-14,QPR,Blackburn,0,2
+2026-03-14,Wrexham,Sheffield United,1,1
+2026-03-14,Sheffield Weds,West Brom,2,1
+2026-03-14,Watford,Southampton,1,1
+2026-03-14,Stoke,Swansea,0,1
+2026-03-21,Birmingham,Middlesbrough,7,3
+2026-03-21,Leicester,Millwall,1,2
+2026-03-21,Norwich,Ipswich,0,0
+2026-03-21,Hull,Oxford,1,1
+2026-03-21,Portsmouth,Derby,1,1
+2026-03-21,Coventry,Preston,0,1
+2026-03-21,QPR,Charlton,1,1
+2026-03-21,Bristol City,Sheffield United,0,2
+2026-03-21,Sheffield Weds,Blackburn,1,0
+2026-03-21,Wrexham,Southampton,1,1
+2026-03-21,Stoke,West Brom,1,0
+2026-03-21,Watford,Swansea,1,2
+2026-03-28,Millwall,Birmingham,0,1
+2026-03-28,Norwich,Middlesbrough,3,0
+2026-03-28,Leicester,Oxford,4,1
+2026-03-28,Portsmouth,Ipswich,3,4
+2026-03-28,Hull,Preston,0,0
+2026-03-28,QPR,Derby,1,1
+2026-03-28,Coventry,Sheffield United,3,1
+2026-03-28,Sheffield Weds,Charlton,0,1
+2026-03-28,Bristol City,Southampton,3,0
+2026-03-28,Stoke,Blackburn,3,2
+2026-03-28,Wrexham,Swansea,0,2
+2026-03-28,Watford,West Brom,3,1
+2026-04-04,Birmingham,Norwich,2,1
+2026-04-04,Millwall,Oxford,0,2
+2026-04-04,Portsmouth,Middlesbrough,0,0
+2026-04-04,Leicester,Preston,1,1
+2026-04-04,QPR,Ipswich,2,1
+2026-04-04,Hull,Sheffield United,3,0
+2026-04-04,Sheffield Weds,Derby,0,3
+2026-04-04,Coventry,Southampton,3,1
+2026-04-04,Stoke,Charlton,1,1
+2026-04-04,Bristol City,Swansea,2,2
+2026-04-04,Watford,Blackburn,2,0
+2026-04-04,Wrexham,West Brom,2,0
+2026-04-11,Oxford,Birmingham,2,2
+2026-04-11,Portsmouth,Norwich,4,3
+2026-04-11,Millwall,Preston,1,1
+2026-04-11,QPR,Middlesbrough,3,4
+2026-04-11,Leicester,Sheffield United,0,2
+2026-04-11,Sheffield Weds,Ipswich,1,0
+2026-04-11,Hull,Southampton,1,1
+2026-04-11,Stoke,Derby,0,6
+2026-04-11,Coventry,Swansea,3,0
+2026-04-11,Watford,Charlton,2,1
+2026-04-11,Bristol City,West Brom,1,1
+2026-04-11,Wrexham,Blackburn,3,0
+2026-04-18,Birmingham,Portsmouth,1,1
+2026-04-18,Oxford,Preston,4,2
+2026-04-18,QPR,Norwich,5,0
+2026-04-18,Millwall,Sheffield United,2,1
+2026-04-18,Sheffield Weds,Middlesbrough,2,0
+2026-04-18,Leicester,Southampton,2,2
+2026-04-18,Stoke,Ipswich,2,1
+2026-04-18,Hull,Swansea,2,2
+2026-04-18,Watford,Derby,1,0
+2026-04-18,Coventry,West Brom,2,0
+2026-04-18,Wrexham,Charlton,2,1
+2026-04-18,Bristol City,Blackburn,2,2
+2026-04-25,Preston,Birmingham,2,0
+2026-04-25,QPR,Portsmouth,5,1
+2026-04-25,Oxford,Sheffield United,1,2
+2026-04-25,Sheffield Weds,Norwich,1,1
+2026-04-25,Millwall,Southampton,0,1
+2026-04-25,Stoke,Middlesbrough,1,0
+2026-04-25,Leicester,Swansea,5,1
+2026-04-25,Watford,Ipswich,1,2
+2026-04-25,Hull,West Brom,1,1
+2026-04-25,Wrexham,Derby,2,0
+2026-04-25,Coventry,Blackburn,1,0
+2026-04-25,Bristol City,Charlton,0,1
+2026-05-02,Birmingham,QPR,4,1
+2026-05-02,Preston,Sheffield United,0,1
+2026-05-02,Sheffield Weds,Portsmouth,0,0
+2026-05-02,Oxford,Southampton,0,2
+2026-05-02,Stoke,Norwich,1,2
+2026-05-02,Millwall,Swansea,1,0
+2026-05-02,Watford,Middlesbrough,3,0
+2026-05-02,Leicester,West Brom,2,0
+2026-05-02,Wrexham,Ipswich,2,2
+2026-05-02,Hull,Blackburn,3,3
+2026-05-02,Bristol City,Derby,2,0
+2026-05-02,Coventry,Charlton,4,2
+2026-05-09,Sheffield United,Birmingham,5,2
+2026-05-09,Sheffield Weds,QPR,0,3
+2026-05-09,Preston,Southampton,1,1
+2026-05-09,Stoke,Portsmouth,1,1
+2026-05-09,Oxford,Swansea,1,3
+2026-05-09,Watford,Norwich,1,4
+2026-05-09,Millwall,West Brom,2,0
+2026-05-09,Wrexham,Middlesbrough,2,1
+2026-05-09,Leicester,Blackburn,1,1
+2026-05-09,Bristol City,Ipswich,0,4
+2026-05-09,Hull,Charlton,2,1
+2026-05-09,Coventry,Derby,1,0
+2026-05-16,Birmingham,Sheffield Weds,2,0
+2026-05-16,Sheffield United,Southampton,1,1
+2026-05-16,Stoke,QPR,0,2
+2026-05-16,Preston,Swansea,1,0
+2026-05-16,Watford,Portsmouth,2,0
+2026-05-16,Oxford,West Brom,1,2
+2026-05-16,Wrexham,Norwich,2,2
+2026-05-16,Millwall,Blackburn,2,0
+2026-05-16,Bristol City,Middlesbrough,3,0
+2026-05-16,Leicester,Charlton,1,2
+2026-05-16,Coventry,Ipswich,0,1
+2026-05-16,Hull,Derby,0,1
+2026-05-23,Southampton,Birmingham,3,2
+2026-05-23,Stoke,Sheffield Weds,0,1
+2026-05-23,Sheffield United,Swansea,2,3
+2026-05-23,Watford,QPR,0,0
+2026-05-23,Preston,West Brom,2,2
+2026-05-23,Wrexham,Portsmouth,1,0
+2026-05-23,Oxford,Blackburn,1,0
+2026-05-23,Bristol City,Norwich,2,2
+2026-05-23,Millwall,Charlton,0,0
+2026-05-23,Coventry,Middlesbrough,2,1
+2026-05-23,Leicester,Derby,0,1
+2026-05-23,Hull,Ipswich,1,1
+2026-05-30,Birmingham,Stoke,4,2
+2026-05-30,Southampton,Swansea,2,2
+2026-05-30,Watford,Sheffield Weds,4,2
+2026-05-30,Sheffield United,West Brom,4,2
+2026-05-30,Wrexham,QPR,4,4
+2026-05-30,Preston,Blackburn,3,1
+2026-05-30,Bristol City,Portsmouth,1,1
+2026-05-30,Oxford,Charlton,2,1
+2026-05-30,Coventry,Norwich,1,0
+2026-05-30,Millwall,Derby,0,1
+2026-05-30,Hull,Middlesbrough,3,1
+2026-05-30,Leicester,Ipswich,1,2
+2026-06-06,Swansea,Birmingham,2,0
+2026-06-06,Watford,Stoke,3,1
+2026-06-06,Southampton,West Brom,2,0
+2026-06-06,Wrexham,Sheffield Weds,3,3
+2026-06-06,Sheffield United,Blackburn,2,0
+2026-06-06,Bristol City,QPR,0,3
+2026-06-06,Preston,Charlton,1,3
+2026-06-06,Coventry,Portsmouth,4,1
+2026-06-06,Oxford,Derby,2,4
+2026-06-06,Hull,Norwich,1,2
+2026-06-06,Millwall,Ipswich,4,2
+2026-06-06,Leicester,Middlesbrough,4,3
+2026-06-13,Birmingham,Watford,3,1
+2026-06-13,Swansea,West Brom,3,2
+2026-06-13,Wrexham,Stoke,2,3
+2026-06-13,Southampton,Blackburn,4,1
+2026-06-13,Bristol City,Sheffield Weds,0,0
+2026-06-13,Sheffield United,Charlton,4,0
+2026-06-13,Coventry,QPR,0,0
+2026-06-13,Preston,Derby,0,2
+2026-06-13,Hull,Portsmouth,1,0
+2026-06-13,Oxford,Ipswich,1,1
+2026-06-13,Leicester,Norwich,0,1
+2026-06-13,Millwall,Middlesbrough,3,0
+2026-06-20,West Brom,Birmingham,3,2
+2026-06-20,Wrexham,Watford,0,0
+2026-06-20,Swansea,Blackburn,4,2
+2026-06-20,Bristol City,Stoke,3,1
+2026-06-20,Southampton,Charlton,6,0
+2026-06-20,Coventry,Sheffield Weds,1,1
+2026-06-20,Sheffield United,Derby,1,3
+2026-06-20,Hull,QPR,4,1
+2026-06-20,Preston,Ipswich,2,2
+2026-06-20,Leicester,Portsmouth,1,0
+2026-06-20,Oxford,Middlesbrough,0,0
+2026-06-20,Millwall,Norwich,0,1

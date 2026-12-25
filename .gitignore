@@ -1,0 +1,15 @@
+/build/
+/build-browser/
+/site/node_modules/
+/site/.next/
+/site/out/
+/site/public/engine/
+/site/next-env.d.ts
+/site/*.tsbuildinfo
+/site/test-results/
+/site/playwright-report/
+# Emscripten, when GitHub installs it here
+/emsdk/
+# Written by next dev
+/site/AGENTS.md
+/site/CLAUDE.md

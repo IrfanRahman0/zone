@@ -1,0 +1,66 @@
+/* How the visuals look. Everything is inside .picture, so none of it reaches the rest of the page. */
+.picture {
+  text { font: 500 12px var(--font-body); fill: var(--color-soft); text-anchor: middle; }
+  .code { font-weight: 700; font-size: 13px; fill: var(--color-ink); }
+  .mine .code { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+  .chalk { fill: none; stroke: var(--color-ink); stroke-opacity: .38; stroke-width: 1.5; }
+  .mown { fill: var(--color-grass); opacity: .16; }
+  .top-zone { fill: var(--color-grass); opacity: .4; } .low-zone { fill: var(--color-ink); opacity: .09; }
+  .net { fill: none; stroke: var(--color-ink); stroke-opacity: .16; } .ball circle { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: .13; } .ball .seam { fill: none; stroke: var(--color-ink); stroke-width: .13; } .ball .panel { fill: var(--color-ink); }
+  .code { paint-order: stroke; stroke: var(--color-paper); stroke-opacity: .8; stroke-width: 3; }
+  .outer-wall { fill: var(--color-ink); opacity: .85; } .concourse { fill: color-mix(in srgb, var(--color-grass) 55%, var(--color-paper)); } .bowl { fill: color-mix(in srgb, var(--color-soft) 26%, var(--color-paper)); }
+  .boards { fill: var(--color-ink); } .lawn { fill: color-mix(in srgb, var(--color-grass) 72%, var(--color-paper)); } .mown.strong { opacity: .55; } .chalk.light { stroke: var(--color-paper); stroke-opacity: .95; } .goal-box { fill: none; stroke: var(--color-paper); stroke-width: 1.2; }
+  .elevens path { fill: none; stroke: var(--color-ink); stroke-width: 5.5; stroke-linecap: round; } .elevens .away { stroke: var(--color-paper); }
+  .stand path { fill: none; stroke-linecap: round; } .stand .block { fill: transparent; stroke: none; } .empty { stroke: var(--color-ink); stroke-opacity: .16; } .taken { stroke: var(--color-soft); } .scarves { stroke: var(--color-ink); }
+  .stand.mine .block { fill: var(--color-ink); fill-opacity: .16; } .stand.mine .taken { stroke: var(--color-ink); } .stand.hot .block { fill: var(--color-hot); fill-opacity: .17; } .stand.hot .taken { stroke: var(--color-hot); } .stand.cold .block { fill: var(--color-cold); fill-opacity: .15; } .stand.cold .taken { stroke: var(--color-cold); }
+  .stand:is(.hot, .cold) .scarves { stroke: var(--color-paper); } .stairs { stroke: var(--color-paper); stroke-width: 3; } .ribs { stroke: var(--color-ink); stroke-opacity: .5; } .walkway { fill: none; stroke: var(--color-paper); stroke-width: 3; }
+  .plate path { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 1.2; } .plate text { font-weight: 700; fill: var(--color-ink); } .plate.mine path { fill: var(--color-ink); } .plate.mine text { fill: var(--color-paper); }
+  .plate.hot path { fill: var(--color-hot); } .plate.cold path { fill: var(--color-cold); } .plate:is(.hot, .cold) text { fill: #fff; } .plate.mine:is(.hot, .cold) path { stroke-width: 3; }
+  .tree circle, .crown { fill: var(--color-soft); } .tree .leaf, .leaf { fill: var(--color-grass); } .tree-shade { fill: var(--color-ink); opacity: .16; }
+  .tower { fill: var(--color-ink); } .bulbs { fill: none; stroke: #ffe9a3; stroke-width: 3; stroke-linecap: round; } .light-cone { fill: #fff6d0; opacity: .13; } .smoke { fill: var(--color-hot); }
+  .pass { fill: none; stroke: var(--color-ink); stroke-opacity: .4; stroke-width: 1.8; } .pass.mine { stroke-opacity: 1; stroke-width: 3; }
+  .ring { fill: none; stroke: var(--color-ink); stroke-width: 2.5; }
+  .gain { font-weight: 700; fill: #0a6044; paint-order: stroke; stroke: var(--color-paper); stroke-width: 4; }
+  .beam { fill: #ffe48a; opacity: .22; } .rain { fill: none; }
+  .far-stand path { fill: none; stroke: var(--color-soft); stroke-linecap: round; } .far-stand .other { stroke: var(--color-grass); }
+  .board { fill: var(--color-ink); } .board-text { font-family: var(--font-display); fill: var(--color-paper); letter-spacing: .12em; }
+  .grass { fill: var(--color-grass); opacity: .42; } .checks { fill: var(--color-paper); opacity: .2; } .painted { font-weight: 600; fill: var(--color-ink); opacity: .75; }
+  .posts { fill: none; stroke: var(--color-ink); stroke-width: 2.5; stroke-linejoin: round; }
+  .arrow path { fill: none; stroke: var(--color-ink); stroke-width: 2; stroke-dasharray: 5 4; } .arrow .tip { fill: var(--color-ink); stroke: none; }
+  .arrow.up path { stroke: #0a6044; } .arrow.up .tip { fill: #0a6044; }
+  .shade { fill: var(--color-ink); opacity: .22; } .legs, .socks { fill: none; stroke-linecap: round; stroke-width: .3; stroke: #c9a58c; } .socks { stroke: var(--color-ink); stroke-width: .34; }
+  .shorts { fill: var(--color-ink); } .kit { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: .12; stroke-linejoin: round; } .band { fill: var(--color-grass); }
+  .face { fill: #d8b49b; } .hair { fill: var(--color-ink); } .tag { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 1; }
+  .man.mine .kit { fill: var(--color-ink); } .man.mine .band { fill: var(--color-paper); } .man.mine .tag { fill: var(--color-ink); } .man .code { stroke: none; text-decoration: none; } .man.mine .code { fill: var(--color-paper); }
+  .man.hot :is(.kit, .tag) { fill: var(--color-hot); } .man.cold :is(.kit, .tag) { fill: var(--color-cold); } .man:is(.hot, .cold) .code { fill: #fff; } .man:is(.hot, .cold) .band { fill: var(--color-paper); }
+  .man.mine:is(.hot, .cold) .tag { stroke-width: 3; }
+  .boots { fill: none; stroke: var(--color-ink); stroke-width: .26; stroke-linecap: round; } .arms-bare { fill: none; stroke: #c9a58c; stroke-width: .26; stroke-linecap: round; }
+  .man .pattern { fill: none; stroke: var(--color-grass); stroke-width: .22; } .number { font-weight: 700; fill: var(--color-ink); paint-order: stroke; stroke: var(--color-paper); stroke-width: .3; }
+  .man.mine .number { fill: var(--color-paper); stroke: var(--color-ink); } .man.mine .pattern { stroke: var(--color-soft); } .man.hot .number { fill: #fff; stroke: var(--color-hot); } .man.cold .number { fill: #fff; stroke: var(--color-cold); } .man:is(.hot, .cold) .pattern { stroke: #fff; stroke-opacity: .35; }
+  .trophy path { fill: var(--color-ink); } .trophy .handles { fill: none; stroke: var(--color-ink); stroke-width: .12; }
+  .sky-top { stop-color: color-mix(in srgb, var(--color-grass) 22%, var(--color-paper)); } .sky-low { stop-color: color-mix(in srgb, var(--color-soft) 38%, var(--color-paper)); } .sunrays { fill: #fff3cf; opacity: .5; } .birds { fill: none; stroke: var(--color-ink); stroke-width: 1.4; stroke-linecap: round; }
+  .peak { fill: color-mix(in srgb, var(--color-soft) 48%, var(--color-paper)); } .snow { fill: #fff; } .storm { fill: color-mix(in srgb, var(--color-soft) 45%, var(--color-paper)); opacity: .75; } .storm.dark { fill: var(--color-ink); opacity: 1; }
+  .cloth { fill: var(--color-paper); } .kit-mark { fill: var(--color-grass); } .seams { fill: none; stroke: var(--color-ink); stroke-opacity: .28; stroke-width: .7; } .shadow-side { fill: var(--color-ink); opacity: .16; } .gleam { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; opacity: .8; } .rim { fill: none; stroke: var(--color-ink); stroke-width: 1.3; }
+  .skirt { fill: var(--color-ink); } .ropes { stroke: var(--color-ink); stroke-width: .8; } .burner { fill: #f0a02e; } .crew { fill: none; stroke: #c9a58c; stroke-width: 5; stroke-linecap: round; } .cheer { stroke: #c9a58c; stroke-width: 1.6; stroke-linecap: round; } .basket { fill: #b98a5c; stroke: var(--color-ink); stroke-width: 1; } .weave { stroke: var(--color-ink); stroke-opacity: .4; stroke-width: .7; } .bags { fill: none; stroke: var(--color-soft); stroke-width: 3.6; stroke-linecap: round; }
+  .balloon .tag { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 1; } .balloon text { font-weight: 700; fill: var(--color-ink); } .balloon .place { paint-order: stroke; stroke: var(--color-paper); stroke-width: 3; }
+  .balloon.mine .tag { fill: var(--color-ink); } .balloon.mine text:not(.place) { fill: var(--color-paper); } .balloon.mine .kit-mark { fill: var(--color-ink); } .balloon.mine .rim { stroke-width: 3; }
+  .balloon.hot .cloth { fill: #f3b9ae; } .balloon.hot :is(.kit-mark, .tag) { fill: var(--color-hot); } .balloon.cold .cloth { fill: #b9caec; } .balloon.cold :is(.kit-mark, .tag) { fill: var(--color-cold); } .balloon:is(.hot, .cold) text:not(.place) { fill: #fff; }
+  .warmth { fill: var(--color-hot); opacity: .16; } .rain { stroke: var(--color-cold); stroke-width: 1.5; stroke-linecap: round; } .bolt { fill: #ffd97a; stroke: var(--color-ink); stroke-width: .7; }
+  .sun { fill: #ffe9b8; } .hill { fill: color-mix(in srgb, var(--color-grass) 58%, var(--color-paper)); } .hill.far { fill: color-mix(in srgb, var(--color-grass) 35%, var(--color-paper)); } .cloud { fill: #fff; opacity: .85; }
+  .trunk { fill: none; stroke: var(--color-ink); stroke-width: 1.8; } .house { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: .8; } .roof { fill: var(--color-ink); } .window { fill: var(--color-soft); } .bulb { fill: #ffd97a; }
+  .verge { fill: none; stroke: var(--color-paper); stroke-linejoin: round; } .tarmac { fill: none; stroke: color-mix(in srgb, var(--color-soft) 72%, var(--color-paper)); stroke-linejoin: round; } .dashes { fill: none; stroke: var(--color-paper); stroke-width: 2; stroke-dasharray: 9 9; }
+  .arena { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 1.5; } .arena-roof { fill: var(--color-ink); } .arches { fill: var(--color-soft); } .bunting { fill: #dc2f2f; stroke: var(--color-ink); stroke-width: 1; } .lights { fill: none; stroke: var(--color-ink); stroke-width: 2.5; }
+  .border-line { stroke: var(--color-paper); stroke-width: 4; } .sign { fill: var(--color-ink); } .sign-text { font-size: 10.5px; font-weight: 600; fill: var(--color-paper); }
+  .bus .body { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 1.8; } .glass { fill: var(--color-soft); } .riders { fill: none; stroke: var(--color-paper); stroke-width: 6; stroke-linecap: round; } .trim { stroke: var(--color-ink); stroke-width: 1.5; } .vents { fill: var(--color-ink); }
+  .tyre { fill: var(--color-ink); stroke: var(--color-paper); stroke-width: 1; } .hub { fill: var(--color-paper); } .spokes { stroke: var(--color-ink); stroke-width: 1; } .bus text { font-weight: 700; fill: var(--color-ink); } .steam { fill: #fff; } .flame { fill: var(--color-hot); }
+  .bus.mine .body { fill: var(--color-ink); } .bus.mine .trim { stroke: var(--color-paper); } .bus.hot .body { fill: var(--color-hot); } .bus.cold .body { fill: var(--color-cold); } .bus:is(.mine, .hot, .cold) text { fill: #fff; } .bus.mine:is(.hot, .cold) .body { stroke-width: 4.5; }
+
+  .infield { fill: color-mix(in srgb, var(--color-grass) 46%, var(--color-paper)); } .gravel { fill: #dccdaa; } .tyres { stroke: var(--color-ink); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 0 6.5; }
+  .shore { fill: #dccdaa; } .lake { fill: #7fa6c4; } .waves { fill: none; stroke: #fff; stroke-opacity: .7; stroke-width: 1.3; } .hull { fill: var(--color-ink); } .sail { fill: #fff; stroke: var(--color-ink); stroke-width: .6; }
+  .pit-lane { fill: none; stroke: color-mix(in srgb, var(--color-soft) 55%, var(--color-paper)); stroke-width: 11; } .pit-crew { fill: none; stroke: #dc2f2f; stroke-width: 4; stroke-linecap: round; }
+  .curb { fill: none; stroke: #fff; } .curb.red { stroke: #dc2f2f; stroke-dasharray: 6 6; } .rubber { fill: none; stroke: var(--color-ink); stroke-opacity: .13; } .start { fill: #fff; } .checker { fill: var(--color-ink); } .grid-box { fill: none; stroke: #fff; stroke-width: 1.6; } .stand-back { fill: color-mix(in srgb, var(--color-soft) 26%, var(--color-paper)); }
+  .shell { fill: var(--color-paper); stroke: var(--color-ink); stroke-width: 1; } .livery { fill: var(--color-soft); } .wing, .rubber-tyre { fill: var(--color-ink); } .rubber-tyre { stroke: #ffffff70; stroke-width: .6; } .arms { fill: none; stroke: var(--color-ink); stroke-width: 1.2; } .cockpit { fill: var(--color-ink); } .helmet { fill: #f0c04a; } .halo { fill: none; stroke: var(--color-ink); stroke-width: 1; }
+  .car.mine .shell { fill: var(--color-ink); stroke: var(--color-paper); } .car.mine .livery { fill: var(--color-grass); } .car.hot .shell { fill: var(--color-hot); } .car.cold .shell { fill: var(--color-cold); } .car:is(.hot, .cold) .livery { fill: #fff; }
+  .spark { fill: #ffd97a; } .speed { stroke: #fff; stroke-width: 1.4; stroke-linecap: round; } .exhaust { fill: #59636f; }
+  .big-screen { fill: var(--color-ink); stroke: var(--color-paper); stroke-width: 2; } .screen-text { font-weight: 700; fill: #ffe9a3; } .copter { fill: var(--color-ink); } .blades { stroke: var(--color-ink); stroke-opacity: .55; stroke-width: 1.8; }
+}

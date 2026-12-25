@@ -1,0 +1,84 @@
+@import "tailwindcss";
+/* The visuals have their own styles, so the class names in them are not Tailwind ones. */
+@source not "../visuals";
+
+/* Mist. Each color becomes a set of Tailwind classes, such as bg-ink and text-soft. */
+@theme {
+  --breakpoint-room: 75rem; /* 1200px, wide enough for everything on one screen. Tailwind needs rem to sort it with its own sizes */
+  --font-display: var(--font-michroma), sans-serif;
+  --font-body: var(--font-saira), sans-serif;
+  --color-ink: #20263f;
+  --color-soft: #4e626c;
+  --color-grass: #a0babc;
+  --color-paper: #f7f9ff;
+  --color-mist: #eaefff;
+  --color-row: #e8eff4;
+  --color-line: #20263f22;
+  --color-hot: #c93a32;
+  --color-cold: #2f62c0;
+  --color-bad: #a92a23;
+  --color-good: #0a6044;
+  --color-focus: #2456d6;
+  --color-wave-red: #dc2f2f;
+}
+
+/* Phones and tablets keep the header in place, unless the screen is too short to spare the room. */
+@custom-variant pinned {
+  @media (width < 75rem) and (height >= 30rem) { @slot; }
+}
+
+@layer base {
+  html {
+    @variant pinned { scroll-padding-top: 4rem; } /* the header's height, so nothing stops underneath it */
+    min-height: 100%;
+    scrollbar-gutter: stable;
+    background: linear-gradient(#eaefff, #e5efed 700px, #c5cdd6 1900px) #eaefff; /* phones color the strip around the clock with the last one */
+    color: var(--color-ink);
+    font: 500 16px/1.45 var(--font-body);
+    font-variant-numeric: tabular-nums;
+  }
+  button, select { cursor: pointer; }
+  button:disabled, select:disabled { cursor: default; opacity: .5; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  :focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+}
+
+/* The tint of a winning or losing run fades in and out. */
+@property --tint { syntax: "<color>"; inherits: true; initial-value: transparent; }
+
+@keyframes new-letter { 0%, 40% { color: var(--color-wave-red); } 60%, 80% { color: var(--color-focus); } 100% { color: inherit; } }
+
+@layer components {
+  .season-row { position: relative; --tint: transparent; transition: --tint .6s; }
+  .season-row td { background-image: linear-gradient(var(--tint) 0 0); }
+  .season-row td:first-child { background-image: none; }
+  .season-row[data-run="hot"] { --tint: color-mix(in srgb, var(--color-hot) calc(8% + 26% * var(--heat)), transparent); }
+  .season-row[data-run="cold"] { --tint: color-mix(in srgb, var(--color-cold) calc(8% + 22% * var(--heat)), transparent); }
+  /* A row that is moving is solid, so names never mix. */
+  .season-row[data-moving] { will-change: transform; }
+  .season-row[data-moving] td:not(:first-child) { background-color: var(--color-row); }
+  .season-row[data-chosen] td { background-color: #f9fbff; }
+
+  /* Moving text: a wave of red, then blue. */
+  .word { display: inline-block; white-space: nowrap; }
+  .word > span { display: inline-block; transition: color 110ms linear; }
+  .word > .wait { opacity: 0; }
+  .word > .red { color: var(--color-wave-red); transition: none; }
+  .word > .blue { color: var(--color-focus); }
+  .word > .new { animation: new-letter 620ms both; }
+
+  /* Browsers that support it draw the whole dropdown in the site's own style; the others still get its colors. */
+  select { --list: color-mix(in srgb, var(--color-grass) 34%, var(--color-paper)); }
+  select option { background-color: var(--list); color: var(--color-ink); }
+  @supports (appearance: base-select) {
+    select, ::picker(select) { appearance: base-select; }
+    select { display: inline-flex; align-items: center; justify-content: space-between; gap: 10px; }
+    select::picker-icon { content: ""; width: 9px; height: 9px; margin: -5px 3px 0 0; border: solid currentColor; border-width: 0 2px 2px 0; rotate: 45deg; transition: rotate .18s, margin .18s; }
+    select:open::picker-icon { rotate: 225deg; margin-top: 5px; }
+    ::picker(select) { margin-block: 5px; padding: 5px; background: var(--list); color: var(--color-ink); border: 1px solid var(--color-soft); font: 500 16px/1.3 var(--font-body); }
+    select option { min-height: 38px; padding: 0 12px; display: flex; align-items: center; }
+    select option::checkmark { display: none; }
+    select option:is(:hover, :focus-visible) { background-color: color-mix(in srgb, var(--color-grass) 75%, var(--color-paper)); outline: none; }
+    select option:checked { background-color: var(--color-ink); color: var(--color-mist); font-weight: 700; }
+  }
+}

@@ -1,0 +1,381 @@
+date,home,away,home_goals,away_goals
+2025-08-16,Arsenal,Wolves,1,1
+2025-08-16,West Ham,Aston Villa,2,3
+2025-08-16,Bournemouth,Tottenham,0,0
+2025-08-16,Sunderland,Brentford,6,0
+2025-08-16,Brighton,Nott'm Forest,1,1
+2025-08-16,Newcastle,Burnley,2,6
+2025-08-16,Chelsea,Man United,4,0
+2025-08-16,Man City,Crystal Palace,0,3
+2025-08-16,Everton,Liverpool,2,2
+2025-08-16,Leeds,Fulham,1,0
+2025-08-23,Aston Villa,Arsenal,2,3
+2025-08-23,Bournemouth,Wolves,2,0
+2025-08-23,West Ham,Brentford,1,0
+2025-08-23,Brighton,Tottenham,0,0
+2025-08-23,Sunderland,Burnley,1,3
+2025-08-23,Chelsea,Nott'm Forest,1,0
+2025-08-23,Newcastle,Crystal Palace,1,3
+2025-08-23,Everton,Man United,2,2
+2025-08-23,Man City,Fulham,2,2
+2025-08-23,Leeds,Liverpool,1,1
+2025-08-30,Arsenal,Bournemouth,1,0
+2025-08-30,Aston Villa,Brentford,1,1
+2025-08-30,Brighton,Wolves,1,2
+2025-08-30,West Ham,Burnley,4,0
+2025-08-30,Chelsea,Tottenham,1,1
+2025-08-30,Sunderland,Crystal Palace,1,0
+2025-08-30,Everton,Nott'm Forest,2,2
+2025-08-30,Newcastle,Fulham,1,2
+2025-08-30,Leeds,Man United,0,4
+2025-08-30,Man City,Liverpool,0,1
+2025-09-06,Brentford,Arsenal,0,0
+2025-09-06,Brighton,Bournemouth,1,0
+2025-09-06,Aston Villa,Burnley,2,1
+2025-09-06,Chelsea,Wolves,3,0
+2025-09-06,West Ham,Crystal Palace,2,0
+2025-09-06,Everton,Tottenham,0,2
+2025-09-06,Sunderland,Fulham,0,1
+2025-09-06,Leeds,Nott'm Forest,1,3
+2025-09-06,Newcastle,Liverpool,1,0
+2025-09-06,Man City,Man United,1,2
+2025-09-13,Arsenal,Brighton,0,1
+2025-09-13,Brentford,Burnley,2,0
+2025-09-13,Chelsea,Bournemouth,3,2
+2025-09-13,Aston Villa,Crystal Palace,0,2
+2025-09-13,Everton,Wolves,3,2
+2025-09-13,West Ham,Fulham,1,0
+2025-09-13,Leeds,Tottenham,2,1
+2025-09-13,Sunderland,Liverpool,1,2
+2025-09-13,Man City,Nott'm Forest,0,2
+2025-09-13,Newcastle,Man United,3,0
+2025-09-20,Burnley,Arsenal,2,3
+2025-09-20,Chelsea,Brighton,0,1
+2025-09-20,Brentford,Crystal Palace,1,2
+2025-09-20,Everton,Bournemouth,3,1
+2025-09-20,Aston Villa,Fulham,0,2
+2025-09-20,Leeds,Wolves,2,2
+2025-09-20,West Ham,Liverpool,3,0
+2025-09-20,Man City,Tottenham,1,0
+2025-09-20,Sunderland,Man United,2,0
+2025-09-20,Newcastle,Nott'm Forest,2,1
+2025-09-27,Arsenal,Chelsea,1,0
+2025-09-27,Burnley,Crystal Palace,0,0
+2025-09-27,Everton,Brighton,1,2
+2025-09-27,Brentford,Fulham,1,1
+2025-09-27,Leeds,Bournemouth,2,1
+2025-09-27,Aston Villa,Liverpool,0,3
+2025-09-27,Man City,Wolves,2,1
+2025-09-27,West Ham,Man United,1,2
+2025-09-27,Newcastle,Tottenham,0,2
+2025-09-27,Sunderland,Nott'm Forest,0,0
+2025-10-04,Crystal Palace,Arsenal,1,0
+2025-10-04,Everton,Chelsea,0,2
+2025-10-04,Burnley,Fulham,3,1
+2025-10-04,Leeds,Brighton,4,1
+2025-10-04,Brentford,Liverpool,0,0
+2025-10-04,Man City,Bournemouth,2,1
+2025-10-04,Aston Villa,Man United,1,2
+2025-10-04,Newcastle,Wolves,3,1
+2025-10-04,West Ham,Nott'm Forest,1,1
+2025-10-04,Sunderland,Tottenham,0,2
+2025-10-11,Arsenal,Everton,2,0
+2025-10-11,Crystal Palace,Fulham,0,0
+2025-10-11,Leeds,Chelsea,2,0
+2025-10-11,Burnley,Liverpool,1,1
+2025-10-11,Man City,Brighton,0,2
+2025-10-11,Brentford,Man United,1,1
+2025-10-11,Newcastle,Bournemouth,1,2
+2025-10-11,Aston Villa,Nott'm Forest,0,1
+2025-10-11,Sunderland,Wolves,0,4
+2025-10-11,West Ham,Tottenham,0,0
+2025-10-18,Fulham,Arsenal,2,1
+2025-10-18,Leeds,Everton,2,1
+2025-10-18,Crystal Palace,Liverpool,2,0
+2025-10-18,Man City,Chelsea,2,0
+2025-10-18,Burnley,Man United,2,1
+2025-10-18,Newcastle,Brighton,2,1
+2025-10-18,Brentford,Nott'm Forest,1,0
+2025-10-18,Sunderland,Bournemouth,0,2
+2025-10-18,Aston Villa,Tottenham,0,2
+2025-10-18,West Ham,Wolves,3,2
+2025-10-25,Arsenal,Leeds,4,1
+2025-10-25,Fulham,Liverpool,1,0
+2025-10-25,Man City,Everton,1,2
+2025-10-25,Crystal Palace,Man United,3,2
+2025-10-25,Newcastle,Chelsea,3,0
+2025-10-25,Burnley,Nott'm Forest,0,0
+2025-10-25,Sunderland,Brighton,1,1
+2025-10-25,Brentford,Tottenham,2,0
+2025-10-25,West Ham,Bournemouth,1,4
+2025-10-25,Aston Villa,Wolves,1,1
+2025-11-01,Liverpool,Arsenal,0,3
+2025-11-01,Man City,Leeds,0,0
+2025-11-01,Fulham,Man United,1,1
+2025-11-01,Newcastle,Everton,1,3
+2025-11-01,Crystal Palace,Nott'm Forest,2,1
+2025-11-01,Sunderland,Chelsea,5,1
+2025-11-01,Burnley,Tottenham,0,0
+2025-11-01,West Ham,Brighton,0,0
+2025-11-01,Brentford,Wolves,1,0
+2025-11-01,Aston Villa,Bournemouth,1,1
+2025-11-08,Arsenal,Man City,5,4
+2025-11-08,Liverpool,Man United,5,0
+2025-11-08,Newcastle,Leeds,1,4
+2025-11-08,Fulham,Nott'm Forest,1,0
+2025-11-08,Sunderland,Everton,3,2
+2025-11-08,Crystal Palace,Tottenham,0,1
+2025-11-08,West Ham,Chelsea,0,3
+2025-11-08,Burnley,Wolves,2,2
+2025-11-08,Aston Villa,Brighton,0,3
+2025-11-08,Brentford,Bournemouth,0,0
+2025-11-15,Man United,Arsenal,0,0
+2025-11-15,Newcastle,Man City,2,2
+2025-11-15,Liverpool,Nott'm Forest,3,2
+2025-11-15,Sunderland,Leeds,1,1
+2025-11-15,Fulham,Tottenham,0,1
+2025-11-15,West Ham,Everton,1,1
+2025-11-15,Crystal Palace,Wolves,2,1
+2025-11-15,Aston Villa,Chelsea,2,4
+2025-11-15,Burnley,Bournemouth,2,1
+2025-11-15,Brentford,Brighton,2,4
+2025-11-22,Arsenal,Newcastle,2,1
+2025-11-22,Man United,Nott'm Forest,3,1
+2025-11-22,Sunderland,Man City,2,0
+2025-11-22,Liverpool,Tottenham,1,0
+2025-11-22,West Ham,Leeds,3,0
+2025-11-22,Fulham,Wolves,2,1
+2025-11-22,Aston Villa,Everton,0,3
+2025-11-22,Crystal Palace,Bournemouth,2,2
+2025-11-22,Brentford,Chelsea,2,0
+2025-11-22,Burnley,Brighton,0,3
+2025-11-29,Nott'm Forest,Arsenal,3,0
+2025-11-29,Sunderland,Newcastle,2,0
+2025-11-29,Man United,Tottenham,1,2
+2025-11-29,West Ham,Man City,5,0
+2025-11-29,Liverpool,Wolves,2,0
+2025-11-29,Aston Villa,Leeds,3,2
+2025-11-29,Fulham,Bournemouth,2,0
+2025-11-29,Brentford,Everton,2,3
+2025-11-29,Crystal Palace,Brighton,3,0
+2025-11-29,Burnley,Chelsea,2,1
+2025-12-06,Arsenal,Sunderland,2,0
+2025-12-06,Nott'm Forest,Tottenham,0,0
+2025-12-06,West Ham,Newcastle,2,0
+2025-12-06,Man United,Wolves,1,2
+2025-12-06,Aston Villa,Man City,0,0
+2025-12-06,Liverpool,Bournemouth,1,1
+2025-12-06,Brentford,Leeds,1,1
+2025-12-06,Fulham,Brighton,0,3
+2025-12-06,Burnley,Everton,1,0
+2025-12-06,Crystal Palace,Chelsea,6,1
+2025-12-13,Tottenham,Arsenal,1,0
+2025-12-13,West Ham,Sunderland,1,0
+2025-12-13,Nott'm Forest,Wolves,1,1
+2025-12-13,Aston Villa,Newcastle,2,4
+2025-12-13,Man United,Bournemouth,0,2
+2025-12-13,Brentford,Man City,2,3
+2025-12-13,Liverpool,Brighton,2,1
+2025-12-13,Burnley,Leeds,1,0
+2025-12-13,Fulham,Chelsea,2,1
+2025-12-13,Crystal Palace,Everton,2,0
+2025-12-20,Arsenal,West Ham,1,0
+2025-12-20,Tottenham,Wolves,3,1
+2025-12-20,Aston Villa,Sunderland,0,2
+2025-12-20,Nott'm Forest,Bournemouth,1,2
+2025-12-20,Brentford,Newcastle,0,2
+2025-12-20,Man United,Brighton,0,1
+2025-12-20,Burnley,Man City,1,1
+2025-12-20,Liverpool,Chelsea,2,1
+2025-12-20,Crystal Palace,Leeds,2,0
+2025-12-20,Fulham,Everton,0,1
+2025-12-27,Wolves,Arsenal,0,5
+2025-12-27,Aston Villa,West Ham,0,2
+2025-12-27,Tottenham,Bournemouth,3,1
+2025-12-27,Brentford,Sunderland,1,0
+2025-12-27,Nott'm Forest,Brighton,1,1
+2025-12-27,Burnley,Newcastle,0,1
+2025-12-27,Man United,Chelsea,1,0
+2025-12-27,Crystal Palace,Man City,1,2
+2025-12-27,Liverpool,Everton,3,2
+2025-12-27,Fulham,Leeds,3,1
+2026-01-03,Arsenal,Aston Villa,2,1
+2026-01-03,Wolves,Bournemouth,1,1
+2026-01-03,Brentford,West Ham,1,2
+2026-01-03,Tottenham,Brighton,1,2
+2026-01-03,Burnley,Sunderland,0,0
+2026-01-03,Nott'm Forest,Chelsea,1,1
+2026-01-03,Crystal Palace,Newcastle,1,1
+2026-01-03,Man United,Everton,3,1
+2026-01-03,Fulham,Man City,2,0
+2026-01-03,Liverpool,Leeds,2,0
+2026-01-10,Bournemouth,Arsenal,0,0
+2026-01-10,Brentford,Aston Villa,3,1
+2026-01-10,Wolves,Brighton,2,3
+2026-01-10,Burnley,West Ham,1,1
+2026-01-10,Tottenham,Chelsea,1,1
+2026-01-10,Crystal Palace,Sunderland,1,2
+2026-01-10,Nott'm Forest,Everton,0,4
+2026-01-10,Fulham,Newcastle,1,2
+2026-01-10,Man United,Leeds,1,0
+2026-01-10,Liverpool,Man City,2,0
+2026-01-17,Arsenal,Brentford,1,1
+2026-01-17,Bournemouth,Brighton,4,3
+2026-01-17,Burnley,Aston Villa,1,1
+2026-01-17,Wolves,Chelsea,2,1
+2026-01-17,Crystal Palace,West Ham,4,1
+2026-01-17,Tottenham,Everton,0,1
+2026-01-17,Fulham,Sunderland,2,1
+2026-01-17,Nott'm Forest,Leeds,0,1
+2026-01-17,Liverpool,Newcastle,1,2
+2026-01-17,Man United,Man City,0,1
+2026-01-24,Brighton,Arsenal,2,3
+2026-01-24,Burnley,Brentford,1,1
+2026-01-24,Bournemouth,Chelsea,1,2
+2026-01-24,Crystal Palace,Aston Villa,1,0
+2026-01-24,Wolves,Everton,3,4
+2026-01-24,Fulham,West Ham,0,1
+2026-01-24,Tottenham,Leeds,2,4
+2026-01-24,Liverpool,Sunderland,0,0
+2026-01-24,Nott'm Forest,Man City,3,0
+2026-01-24,Man United,Newcastle,2,1
+2026-01-31,Arsenal,Burnley,2,0
+2026-01-31,Brighton,Chelsea,0,2
+2026-01-31,Crystal Palace,Brentford,0,2
+2026-01-31,Bournemouth,Everton,3,0
+2026-01-31,Fulham,Aston Villa,2,0
+2026-01-31,Wolves,Leeds,2,2
+2026-01-31,Liverpool,West Ham,3,1
+2026-01-31,Tottenham,Man City,0,1
+2026-01-31,Man United,Sunderland,0,0
+2026-01-31,Nott'm Forest,Newcastle,0,0
+2026-02-07,Chelsea,Arsenal,1,2
+2026-02-07,Crystal Palace,Burnley,1,0
+2026-02-07,Brighton,Everton,0,0
+2026-02-07,Fulham,Brentford,2,2
+2026-02-07,Bournemouth,Leeds,4,1
+2026-02-07,Liverpool,Aston Villa,0,0
+2026-02-07,Wolves,Man City,2,1
+2026-02-07,Man United,West Ham,3,1
+2026-02-07,Tottenham,Newcastle,2,0
+2026-02-07,Nott'm Forest,Sunderland,0,2
+2026-02-14,Arsenal,Crystal Palace,1,2
+2026-02-14,Chelsea,Everton,1,0
+2026-02-14,Fulham,Burnley,2,2
+2026-02-14,Brighton,Leeds,1,2
+2026-02-14,Liverpool,Brentford,0,2
+2026-02-14,Bournemouth,Man City,2,0
+2026-02-14,Man United,Aston Villa,0,0
+2026-02-14,Wolves,Newcastle,3,3
+2026-02-14,Nott'm Forest,West Ham,0,0
+2026-02-14,Tottenham,Sunderland,1,0
+2026-02-21,Everton,Arsenal,0,2
+2026-02-21,Fulham,Crystal Palace,0,3
+2026-02-21,Chelsea,Leeds,1,1
+2026-02-21,Liverpool,Burnley,1,0
+2026-02-21,Brighton,Man City,0,0
+2026-02-21,Man United,Brentford,2,0
+2026-02-21,Bournemouth,Newcastle,2,2
+2026-02-21,Nott'm Forest,Aston Villa,3,0
+2026-02-21,Wolves,Sunderland,0,1
+2026-02-21,Tottenham,West Ham,2,1
+2026-02-28,Arsenal,Fulham,0,1
+2026-02-28,Everton,Leeds,1,2
+2026-02-28,Liverpool,Crystal Palace,1,2
+2026-02-28,Chelsea,Man City,0,0
+2026-02-28,Man United,Burnley,0,1
+2026-02-28,Brighton,Newcastle,2,1
+2026-02-28,Nott'm Forest,Brentford,0,0
+2026-02-28,Bournemouth,Sunderland,1,0
+2026-02-28,Tottenham,Aston Villa,0,1
+2026-02-28,Wolves,West Ham,2,0
+2026-03-07,Leeds,Arsenal,1,2
+2026-03-07,Liverpool,Fulham,0,1
+2026-03-07,Everton,Man City,2,2
+2026-03-07,Man United,Crystal Palace,1,0
+2026-03-07,Chelsea,Newcastle,1,0
+2026-03-07,Nott'm Forest,Burnley,3,2
+2026-03-07,Brighton,Sunderland,1,3
+2026-03-07,Tottenham,Brentford,0,0
+2026-03-07,Bournemouth,West Ham,0,2
+2026-03-07,Wolves,Aston Villa,3,0
+2026-03-14,Arsenal,Liverpool,0,0
+2026-03-14,Leeds,Man City,0,1
+2026-03-14,Man United,Fulham,1,0
+2026-03-14,Everton,Newcastle,4,5
+2026-03-14,Nott'm Forest,Crystal Palace,1,0
+2026-03-14,Chelsea,Sunderland,1,3
+2026-03-14,Tottenham,Burnley,2,0
+2026-03-14,Brighton,West Ham,0,0
+2026-03-14,Wolves,Brentford,2,0
+2026-03-14,Bournemouth,Aston Villa,3,2
+2026-03-21,Man City,Arsenal,1,4
+2026-03-21,Man United,Liverpool,1,0
+2026-03-21,Leeds,Newcastle,4,3
+2026-03-21,Nott'm Forest,Fulham,0,2
+2026-03-21,Everton,Sunderland,0,1
+2026-03-21,Tottenham,Crystal Palace,0,0
+2026-03-21,Chelsea,West Ham,1,1
+2026-03-21,Wolves,Burnley,2,3
+2026-03-21,Brighton,Aston Villa,3,1
+2026-03-21,Bournemouth,Brentford,2,2
+2026-03-28,Arsenal,Man United,3,0
+2026-03-28,Man City,Newcastle,2,4
+2026-03-28,Nott'm Forest,Liverpool,1,0
+2026-03-28,Leeds,Sunderland,0,1
+2026-03-28,Tottenham,Fulham,2,1
+2026-03-28,Everton,West Ham,1,6
+2026-03-28,Wolves,Crystal Palace,2,4
+2026-03-28,Chelsea,Aston Villa,1,0
+2026-03-28,Bournemouth,Burnley,0,1
+2026-03-28,Brighton,Brentford,2,3
+2026-04-04,Newcastle,Arsenal,2,2
+2026-04-04,Nott'm Forest,Man United,2,0
+2026-04-04,Man City,Sunderland,1,1
+2026-04-04,Tottenham,Liverpool,0,0
+2026-04-04,Leeds,West Ham,3,1
+2026-04-04,Wolves,Fulham,5,1
+2026-04-04,Everton,Aston Villa,1,0
+2026-04-04,Bournemouth,Crystal Palace,2,0
+2026-04-04,Chelsea,Brentford,0,1
+2026-04-04,Brighton,Burnley,0,1
+2026-04-11,Arsenal,Nott'm Forest,4,1
+2026-04-11,Newcastle,Sunderland,2,1
+2026-04-11,Tottenham,Man United,0,1
+2026-04-11,Man City,West Ham,3,0
+2026-04-11,Wolves,Liverpool,2,1
+2026-04-11,Leeds,Aston Villa,0,0
+2026-04-11,Bournemouth,Fulham,3,1
+2026-04-11,Everton,Brentford,1,1
+2026-04-11,Brighton,Crystal Palace,0,1
+2026-04-11,Chelsea,Burnley,0,0
+2026-04-18,Sunderland,Arsenal,1,2
+2026-04-18,Tottenham,Nott'm Forest,0,0
+2026-04-18,Newcastle,West Ham,1,1
+2026-04-18,Wolves,Man United,0,2
+2026-04-18,Man City,Aston Villa,0,2
+2026-04-18,Bournemouth,Liverpool,4,0
+2026-04-18,Leeds,Brentford,2,1
+2026-04-18,Brighton,Fulham,3,0
+2026-04-18,Everton,Burnley,2,2
+2026-04-18,Chelsea,Crystal Palace,2,3
+2026-04-25,Arsenal,Tottenham,4,1
+2026-04-25,Sunderland,West Ham,1,0
+2026-04-25,Wolves,Nott'm Forest,1,2
+2026-04-25,Newcastle,Aston Villa,0,2
+2026-04-25,Bournemouth,Man United,1,1
+2026-04-25,Man City,Brentford,0,0
+2026-04-25,Brighton,Liverpool,1,0
+2026-04-25,Leeds,Burnley,0,1
+2026-04-25,Chelsea,Fulham,1,1
+2026-04-25,Everton,Crystal Palace,0,3
+2026-05-02,West Ham,Arsenal,5,1
+2026-05-02,Wolves,Tottenham,4,2
+2026-05-02,Sunderland,Aston Villa,2,1
+2026-05-02,Bournemouth,Nott'm Forest,1,2
+2026-05-02,Newcastle,Brentford,2,0
+2026-05-02,Brighton,Man United,3,1
+2026-05-02,Man City,Burnley,3,0
+2026-05-02,Chelsea,Liverpool,2,1
+2026-05-02,Leeds,Crystal Palace,3,1
+2026-05-02,Everton,Fulham,5,3
